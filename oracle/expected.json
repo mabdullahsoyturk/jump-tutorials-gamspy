@@ -1,0 +1,1231 @@
+{
+ "models/algorithms/benders_decomposition.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/algorithms/benders_decomposition.jl",
+  "kind": "executed",
+  "note": "The callback variant needs Gurobi with a full licence and was not run.",
+  "expected": {
+   "objective": -5.1,
+   "decomposition": {
+    "objective": -5.1,
+    "flow": 6.0
+   },
+   "with_feasibility_cuts": {
+    "objective": -5.1,
+    "flow": 6.0
+   }
+  }
+ },
+ "models/algorithms/pdhg.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/algorithms/pdhg.jl",
+  "kind": "executed",
+  "note": "The first-order method of the tutorial stops at a tolerance of about 1e-4.",
+  "rtol": 0.0001,
+  "atol": 0.0001,
+  "expected": {
+   "objective": 204.99994360939291,
+   "x": [
+    15.000070735249105,
+    1.2499547393201815,
+    1.750098059200116,
+    0.0,
+    0.0
+   ],
+   "maximize": -204.99994360939291,
+   "inequalities": 204.99994360939291
+  }
+ },
+ "models/algorithms/rolling_horizon.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/algorithms/rolling_horizon.jl",
+  "kind": "executed",
+  "note": "Upstream code run with the synthetic series of data/rolling_horizon.csv. The objectives of the single windows depend on which alternative optimum was found before, only the total is compared.",
+  "expected": {
+   "objective": 319397.5
+  }
+ },
+ "models/algorithms/tsp_lazy_constraints.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/algorithms/tsp_lazy_constraints.jl",
+  "kind": "executed",
+  "note": "Solved with HiGHS instead of Gurobi.",
+  "expected": {
+   "objective": 744.6016576596794
+  }
+ },
+ "models/conic/experiment_design.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/experiment_design.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/experiment_design.ipynb",
+  "kind": "executed",
+  "note": "np of the D-optimal design is known to about 1e-4 from the interior-point solver.",
+  "atol": 0.001,
+  "expected": {
+   "objective": 5.1031990583785385,
+   "e_optimal": 0.43538461612341406,
+   "d_optimal": 0.3084755066953463,
+   "d_optimal_np": [
+    0.4276217084524849,
+    2.9100041327862063,
+    8.145064015028967e-10,
+    1.0378544222836746e-09,
+    2.915867962777682,
+    2.6732930758232674,
+    2.735405762310066,
+    0.33780735353299585
+   ]
+  }
+ },
+ "models/conic/logistic_regression.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/logistic_regression.jl",
+  "kind": "executed",
+  "note": "The coefficients are compared with an absolute tolerance of 1e-4.",
+  "atol": 0.0001,
+  "expected": {
+   "objective": 104.00525748598399,
+   "l1": 118.1691030290301,
+   "l2_theta": [
+    0.02041319125196799,
+    0.16139907559903122,
+    0.35700773378651635,
+    -0.3078808780875895,
+    -0.3939184991226844,
+    -0.059140410750814866,
+    0.3471736882665517,
+    -0.8812124412628541,
+    0.20125666345535337,
+    0.5409400119659467,
+    0.0809041806916795
+   ],
+   "l1_theta": [
+    1.1193237723581722e-10,
+    0.0563381784199754,
+    0.18883236623789487,
+    -0.0332201946675687,
+    -0.20777477527802743,
+    -4.605551488163875e-11,
+    0.1759474338058995,
+    -0.6475364688987065,
+    0.06941048103359718,
+    0.39102873410372635,
+    1.4019306688858843e-11
+   ],
+   "l1_nonzero": 8
+  }
+ },
+ "models/conic/tips_and_tricks_second_order_cone.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/tips_and_tricks.jl",
+  "kind": "executed",
+  "note": "x and theta are closed forms.",
+  "atol": 1e-05,
+  "expected": {
+   "objective": 0.5773502650695171,
+   "x": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+   ],
+   "least_squares": 0.004979997069489959,
+   "theta": 0.49800000000000005
+  }
+ },
+ "models/conic/tips_and_tricks_exponential_cone.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/tips_and_tricks.jl",
+  "kind": "executed",
+  "atol": 1e-05,
+  "expected": {
+   "exponential": 4.481689031723737,
+   "logarithm": 0.4054651075485465,
+   "log_sum_exp": 1.47277227370699,
+   "entropy": 2.663150385669798,
+   "relative_entropy": 2.6631503868919895
+  }
+ },
+ "models/conic/tips_and_tricks_power_cone.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/tips_and_tricks.jl",
+  "kind": "executed",
+  "atol": 1e-05,
+  "expected": {
+   "power": 3.3749999506241557,
+   "p_norm": 0.9316922485956645,
+   "geometric_mean": 0.2499999970281127
+  }
+ },
+ "models/conic/tips_and_tricks_semidefinite_cone.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/conic/tips_and_tricks.jl",
+  "kind": "executed",
+  "atol": 1e-05,
+  "expected": {
+   "largest_eigenvalue": 7.999999998730902,
+   "root_det": 2.236067922403242,
+   "log_det": 1.4978660301732105,
+   "nuclear_norm": 10.280901634062266,
+   "spectral_norm": 9.508031944584104
+  }
+ },
+ "models/getting_started/debugging.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/debugging.jl",
+  "kind": "executed",
+  "expected": {
+   "objective": 10000.0,
+   "x": 4999.5,
+   "penalized_objective": 0.0,
+   "violation": 1.0,
+   "relaxation_violation": 1.0
+  }
+ },
+ "models/getting_started/design_patterns_for_larger_models.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/design_patterns_for_larger_models.jl",
+  "kind": "executed",
+  "expected": {
+   "objective": 16.0,
+   "binary": {
+    "apple": 1.0,
+    "banana": 0.0,
+    "cherry": 0.0,
+    "date": 1.0,
+    "eggplant": 1.0
+   },
+   "integer": 35.0,
+   "limit_3": 31.0,
+   "negative_capacity": null
+  }
+ },
+ "models/getting_started/passport_cover.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/getting_started_with_data_and_plotting.jl; jump-dev_JuMPTutorials.jl/notebook/using_JuMP/working_with_data_files.ipynb",
+  "kind": "executed",
+  "note": "The set of passports is not unique.",
+  "expected": {
+   "objective": 23.0
+  }
+ },
+ "models/getting_started/getting_started_with_jump.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/getting_started_with_JuMP.jl; jump-dev_JuMPTutorials.jl/notebook/introduction/getting_started_with_JuMP.ipynb",
+  "kind": "executed",
+  "note": "The sign of shadow_price is reversed, see the comment in the model.",
+  "expected": {
+   "objective": 204.99999999999997,
+   "x": 15.000000000000005,
+   "y": 1.249999999999996,
+   "duals": [
+    0.24999999999999922,
+    1.5000000000000007
+   ],
+   "infeasible": true,
+   "matrix_objective": 4.923076923076921
+  }
+ },
+ "models/getting_started/sum_if.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/sum_if.jl",
+  "kind": "derived",
+  "note": "Upstream only solves a feasibility problem; path lengths by breadth-first search on its random graphs.",
+  "expected": {
+   "objective": 9,
+   "small_objective": 3,
+   "small_constraints": 4,
+   "large_constraints": 1000
+  }
+ },
+ "models/getting_started/tolerances.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/getting_started/tolerances.jl",
+  "kind": "derived",
+  "note": "Exact solutions. Upstream gives 1 - n eps / 2 for the first model and compares SCS with it.",
+  "expected": {
+   "objective": 0.8479,
+   "big_m": 1,
+   "capacity": [
+    112359550.56179775,
+    112.35955056179775,
+    112.35955056179775
+   ]
+  }
+ },
+ "models/linear/finance_short_term_financing.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/finance.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/finance.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 92.49694915254233
+  }
+ },
+ "models/linear/finance_combinatorial_auction.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/finance.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/finance.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 21.0
+  }
+ },
+ "models/linear/geographic_clustering.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/geographic_clustering.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/geographic_clustering.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 42992.99999999999
+  }
+ },
+ "models/linear/multiple_solutions.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/multiple_solutions.jl",
+  "kind": "published",
+  "note": "Upstream lists the solutions with Gurobi; the count is stated in its text.",
+  "expected": {
+   "count": 20
+  }
+ },
+ "models/linear/n_queens.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/n-queens.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/n-queens.ipynb",
+  "kind": "derived",
+  "note": "Eight queens on eight different rows, columns and diagonals. The solution is not unique.",
+  "expected": {
+   "queens": 8,
+   "rows": 8,
+   "columns": 8,
+   "diagonals": 8,
+   "antidiagonals": 8
+  }
+ },
+ "models/linear/network_flows_shortest_path.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/network_flows.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/network_flows.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 55.0
+  }
+ },
+ "models/linear/network_flows_assignment.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/network_flows.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/network_flows.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 20.0
+  }
+ },
+ "models/linear/network_flows_max_flow.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/network_flows.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/network_flows.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 6.0
+  }
+ },
+ "models/linear/sports_scheduling.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/sports_scheduling.jl",
+  "kind": "derived",
+  "note": "A single round robin of n teams has at least n - 2 breaks, and half of them are away breaks because each week has as many home as away games. Upstream stops HiGHS after 30 seconds; the run gave the objective 8 with the bound 6.",
+  "expected": {
+   "objective": 6.0,
+   "games": 91
+  }
+ },
+ "models/linear/sudoku.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/sudoku.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/sudoku.ipynb",
+  "kind": "executed",
+  "expected": {
+   "grid": [
+    [
+     5,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     1,
+     2
+    ],
+    [
+     6,
+     7,
+     2,
+     1,
+     9,
+     5,
+     3,
+     4,
+     8
+    ],
+    [
+     1,
+     9,
+     8,
+     3,
+     4,
+     2,
+     5,
+     6,
+     7
+    ],
+    [
+     8,
+     5,
+     9,
+     7,
+     6,
+     1,
+     4,
+     2,
+     3
+    ],
+    [
+     4,
+     2,
+     6,
+     8,
+     5,
+     3,
+     7,
+     9,
+     1
+    ],
+    [
+     7,
+     1,
+     3,
+     9,
+     2,
+     4,
+     8,
+     5,
+     6
+    ],
+    [
+     9,
+     6,
+     1,
+     5,
+     3,
+     7,
+     2,
+     8,
+     4
+    ],
+    [
+     2,
+     8,
+     7,
+     4,
+     1,
+     9,
+     6,
+     3,
+     5
+    ],
+    [
+     3,
+     4,
+     5,
+     2,
+     8,
+     6,
+     1,
+     7,
+     9
+    ]
+   ]
+  }
+ },
+ "models/linear/tips_and_tricks_continuous.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/tips_and_tricks.jl",
+  "kind": "derived",
+  "note": "Upstream only states the constraints; data and objectives were added, the values follow by hand.",
+  "expected": {
+   "absolute_value": [
+    3,
+    3,
+    3
+   ],
+   "one_norm": 2,
+   "infinity_norm": 1,
+   "maximum": 5,
+   "minimum": 2
+  }
+ },
+ "models/linear/tips_and_tricks_discrete.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/tips_and_tricks.jl; jump-dev_JuMPTutorials.jl/notebook/optimization_concepts/integer_programming.ipynb",
+  "kind": "derived",
+  "note": "Upstream only states the constraints; data and objectives were added, the values follow by hand.",
+  "expected": {
+   "modulo": [
+    2,
+    3
+   ],
+   "days_and_hours": [
+    2,
+    2
+   ],
+   "boolean": {
+    "or": [
+     0,
+     1,
+     1,
+     1
+    ],
+    "and": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "not": [
+     1,
+     1,
+     0,
+     0
+    ],
+    "implies": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "disjunction": [
+    12,
+    12
+   ],
+   "indicator": {
+    "active_1_z_0": [
+     20,
+     20
+    ],
+    "active_1_z_1": [
+     1,
+     1
+    ],
+    "active_0_z_0": [
+     1,
+     1
+    ],
+    "active_0_z_1": [
+     20,
+     20
+    ]
+   },
+   "semicontinuous": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1.5,
+     1.5
+    ]
+   ],
+   "semi_integer": [
+    [
+     0,
+     0
+    ],
+    [
+     5,
+     5
+    ],
+    [
+     6,
+     6
+    ]
+   ],
+   "special_ordered_sets": [
+    5,
+    6
+   ]
+  }
+ },
+ "models/linear/tips_and_tricks_piecewise_linear.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/linear/tips_and_tricks.jl",
+  "kind": "derived",
+  "note": "Largest value of the interpolation of x^2 on its breakpoints, and the interpolated value at 0.75.",
+  "expected": {
+   "objective": 4,
+   "x": 2,
+   "y_at_0.75": 0.625
+  }
+ },
+ "models/nonlinear/nested_problems.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/nested_problems.jl",
+  "kind": "executed",
+  "note": "The objective is flat around the optimum; x agrees to 5e-5. The objective found here is slightly smaller.",
+  "rtol": 0.0001,
+  "expected": {
+   "objective": -418983.48680640955,
+   "x": [
+    154.978623436436,
+    180.00961424578398
+   ],
+   "y": [
+    7.072593960662295,
+    5.946569893186169
+   ]
+  }
+ },
+ "models/nonlinear/portfolio.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/portfolio.jl; jump-dev_JuMPTutorials.jl/notebook/modelling/finance.ipynb",
+  "kind": "executed",
+  "note": "The variance limits of the upstream frontier start at the inexact Ipopt minimum, so the returns differ by 2e-5.",
+  "rtol": 5e-05,
+  "expected": {
+   "objective": 22634.417849884147,
+   "x": [
+    497.045529849864,
+    -9.670578501816873e-09,
+    502.9544801594809
+   ],
+   "frontier_return": [
+    12.507831129481357,
+    17.688880830306296,
+    21.66442180419736,
+    25.01595172676732,
+    27.96870592429773,
+    30.638198102334236,
+    33.093048460775194,
+    35.377966751718844,
+    37.52400844107867,
+    39.55378478271321,
+    41.48436542768566,
+    43.32901178641097,
+    45.098269955554535,
+    46.80069066508508,
+    48.389866697500864,
+    49.80280866418414,
+    51.085996432560016,
+    52.26972136537468,
+    53.37405312813316,
+    54.41310180457957,
+    55.397235487868,
+    56.33433779478371,
+    57.23056917355843,
+    58.090852198887674,
+    58.919194118774826,
+    59.718908771349184,
+    60.49277377432671,
+    61.24314466717236,
+    61.97203959345047,
+    62.681203315651814,
+    63.37215641227596,
+    64.04623364539002,
+    64.70461427713583,
+    65.34834630853949,
+    65.97836606661923,
+    66.59551418647646,
+    67.20054876760574,
+    67.79415629209427,
+    68.3769607531832,
+    68.94953134017686,
+    69.5123889493091,
+    70.06601173261681,
+    70.61083985304144,
+    71.14727958028143,
+    71.67570683577871,
+    72.1964702747722,
+    72.7098939772297,
+    73.21627980666464,
+    73.71590948560612
+   ]
+  }
+ },
+ "models/nonlinear/querying_hessians.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/querying_hessians.jl",
+  "kind": "executed",
+  "note": "Upstream issue: the duals enter its Hessian of the Lagrangian with the wrong sign. 'hessian' is the analytic Hessian of f - y'g at the upstream solution. The first constraint is inactive.",
+  "rtol": 1e-05,
+  "atol": 1e-05,
+  "expected": {
+   "objective": 0.04401544007374033,
+   "x": [
+    0.7903587565231842,
+    0.6238546272155127
+   ],
+   "duals": [
+    -8.038451738599348e-08,
+    -0.057440893057712626
+   ],
+   "jacobian": [
+    [
+     1.5807175130463684,
+     0.0
+    ],
+    [
+     2.828426767477394,
+     2.8284267674773935
+    ]
+   ],
+   "hessian": [
+    [
+     502.1733877153591,
+     -316.0286208231583
+    ],
+    [
+     -316.0286208231583,
+     200.11488178611543
+    ]
+   ],
+   "hessian_upstream": [
+    [
+     501.9436239823593,
+     -316.2583843953891
+    ],
+    [
+     -316.2583843953891,
+     199.88511821388457
+    ]
+   ],
+   "eigenvalues_upstream": [
+    0.4443995924983142,
+    701.3843426037456
+   ]
+  }
+ },
+ "models/nonlinear/rosenbrock_derivatives.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/operator_ad.jl; jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/user_defined_hessians.jl",
+  "kind": "executed",
+  "expected": {
+   "objective": 0,
+   "x": [
+    0.9999999999999655,
+    0.9999999999999305
+   ],
+   "gradient": [
+    -30.6755138962634,
+    142.91382224955248
+   ],
+   "hessian": [
+    [
+     -275.6617639949154,
+     -40.41257354880923
+    ],
+    [
+     -40.41257354880923,
+     200.0
+    ]
+   ]
+  }
+ },
+ "models/nonlinear/space_shuttle_reentry_trajectory.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/nonlinear/space_shuttle_reentry_trajectory.jl",
+  "kind": "executed",
+  "note": "Local optimum, same solver (Ipopt).",
+  "expected": {
+   "objective": 0.5965373010628372,
+   "latitude_deg": 34.17906967302553
+  }
+ },
+ "models/transitioning/transitioning_from_matlab_bounds.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/transitioning/transitioning_from_matlab.jl",
+  "kind": "executed",
+  "expected": {
+   "objective": -5.999999998825352
+  }
+ },
+ "models/transitioning/transitioning_from_matlab_robustness.py": {
+  "source": "jump-dev_JuMP.jl/docs/src/tutorials/transitioning/transitioning_from_matlab.jl",
+  "kind": "executed",
+  "note": "Random state of the upstream run, stored in data/robustness.json.",
+  "expected": {
+   "objective": 0.47286631777213517
+  }
+ },
+ "models/introduction/variables_constraints_objective.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/introduction/variables_constraints_objective.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 4.9230769230769225,
+   "scalar_objective": 0.0
+  }
+ },
+ "models/introduction/solvers_and_solutions.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/introduction/solvers_and_solutions.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 2.0,
+   "objectives": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "infeasible": true
+  }
+ },
+ "models/using_jump/problem_modification.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/using_JuMP/problem_modification.ipynb",
+  "kind": "derived",
+  "note": "Upstream does not solve the modified models; the values follow by hand.",
+  "expected": {
+   "smallest_x": [
+    3,
+    2,
+    5,
+    -7
+   ],
+   "largest_x": [
+    0.5,
+    0.3333333333333333,
+    10
+   ],
+   "objectives": [
+    4,
+    83,
+    61,
+    11
+   ]
+  }
+ },
+ "models/using_jump/nonlinear_modelling.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/using_JuMP/nonlinear_modelling.ipynb",
+  "kind": "executed",
+  "note": "Mean and variance are the closed form of the estimate. Upstream issue: the second sample is never passed to the model; the oracle runner adds the missing set_value.",
+  "expected": {
+   "objective": -1466.6397109231787,
+   "first": {
+    "mean": -0.021552173429074128,
+    "variance": 1.1001013978690903,
+    "log_likelihood": -1466.6397109231787
+   },
+   "second": {
+    "mean": -0.02763786400536115,
+    "variance": 0.9258781082838361,
+    "log_likelihood": -1380.4321904431058
+   }
+  }
+ },
+ "models/optimization_concepts/integer_programming.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/optimization_concepts/integer_programming.ipynb",
+  "kind": "derived",
+  "note": "Upstream only states the constraints. Reference: scipy linprog for each value of the binary variable.",
+  "expected": {
+   "objective": 4.615384615384616,
+   "disjunction_y": 0,
+   "conditional": 13.608695652173914,
+   "conditional_y": 1
+  }
+ },
+ "models/optimization_concepts/conic_programming.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/optimization_concepts/conic_programming.ipynb",
+  "kind": "executed",
+  "note": "ECOS and Clarabel stop at a relative accuracy of about 1e-5 for the entropy problem.",
+  "rtol": 1e-05,
+  "expected": {
+   "projection": 1.124006387856033,
+   "projection_dual": 1.1240064271574866,
+   "projection_squared": 1.2633903155885935,
+   "entropy": 2.7074433532425055
+  }
+ },
+ "models/optimization_concepts/benders_decomposition.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/optimization_concepts/benders_decomposition.ipynb; jump-dev_JuMPTutorials.jl/notebook/optimization_concepts/benders_lazy_constraints.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": -4.0,
+   "x": [
+    0.0,
+    1.0
+   ]
+  }
+ },
+ "models/modelling/rocket_control.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/rocket_control.ipynb",
+  "kind": "executed",
+  "note": "Local optimum. The saved notebook output shows the same value; the local optimum found here is 3e-6 higher.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 1.0128340648308056
+  }
+ },
+ "models/modelling/problems_on_graphs.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/problems_on_graphs.ipynb",
+  "kind": "executed",
+  "expected": {
+   "vertex_cover": 3.0,
+   "dominating_set": 4.0,
+   "matching": 8.0,
+   "k_colouring": 3.0
+  }
+ },
+ "models/modelling/power_systems_economic_dispatch.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/power_systems.ipynb",
+  "kind": "executed",
+  "note": "Upstream issue: a demand of 2250 MW exceeds the capacity of 2200 MW, but the status is not checked and the infeasible solve is tabulated with the cost 165000.",
+  "expected": {
+   "objective": 90000.0,
+   "cost_scale": [
+    65000.0,
+    70000.0,
+    75000.0,
+    80000.0,
+    85000.0,
+    90000.0,
+    95000.0,
+    100000.0,
+    105000.0,
+    110000.0,
+    115000.0,
+    120000.0,
+    125000.0,
+    130000.0,
+    135000.0,
+    140000.0,
+    141500.0,
+    143000.0,
+    144500.0,
+    146000.0,
+    147500.0,
+    149000.0,
+    150500.0,
+    152000.0,
+    153500.0,
+    155000.0
+   ],
+   "demand_scale": [
+    30000.0,
+    37500.0,
+    45000.0,
+    52500.0,
+    60000.0,
+    67500.0,
+    75000.0,
+    82500.0,
+    90000.0,
+    105000.00000000003,
+    120000.0,
+    135000.0,
+    150000.0,
+    null
+   ],
+   "demand_scale_wind": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    50.0,
+    200.0,
+    200.0,
+    200.0,
+    200.0,
+    200.0,
+    null
+   ],
+   "in_place": [
+    75000.0,
+    75500.0,
+    76000.0,
+    76500.0,
+    77000.0,
+    77500.0,
+    78000.0,
+    78500.0,
+    79000.0,
+    79500.0,
+    80000.0,
+    80500.0,
+    81000.0,
+    81500.0,
+    82000.0,
+    82500.0,
+    83000.0,
+    83500.0,
+    84000.0,
+    84500.0,
+    85000.0,
+    85500.0,
+    86000.0,
+    86500.0,
+    87000.0,
+    87500.0,
+    88000.0,
+    88500.0,
+    89000.0,
+    89500.0,
+    90000.0,
+    90500.0,
+    91000.0,
+    91500.0,
+    92000.0,
+    92500.0,
+    93000.0,
+    93500.0,
+    94000.0,
+    94500.0,
+    95000.0,
+    95500.0,
+    96000.0,
+    96500.0,
+    97000.0,
+    97500.0,
+    98000.0,
+    98500.0,
+    99000.0,
+    99500.0,
+    100000.0,
+    100500.0,
+    101000.0,
+    101500.0,
+    102000.0,
+    102500.0,
+    103000.0,
+    103500.0,
+    104000.0,
+    104500.0,
+    105000.0,
+    105500.0,
+    106000.0,
+    106500.0,
+    107000.0,
+    107500.0,
+    108000.0,
+    108500.0,
+    109000.0,
+    109500.0,
+    110000.0,
+    110500.0,
+    111000.0,
+    111500.0,
+    112000.0,
+    112500.0,
+    113000.0,
+    113500.0,
+    114000.0,
+    114500.0,
+    115000.0,
+    115500.0,
+    116000.0,
+    116500.0,
+    117000.0,
+    117500.0,
+    118000.0,
+    118500.0,
+    119000.0,
+    119500.0,
+    120000.0,
+    120500.0,
+    121000.0,
+    121500.0,
+    122000.0,
+    122500.0,
+    123000.0,
+    123500.0,
+    124000.0,
+    124500.0,
+    125000.0,
+    125500.0,
+    126000.0,
+    126500.0,
+    127000.0,
+    127500.0,
+    128000.0,
+    128500.0,
+    129000.0,
+    129500.0,
+    130000.0,
+    130500.0,
+    131000.0,
+    131500.0,
+    132000.0,
+    132500.0,
+    133000.0,
+    133500.0,
+    134000.0,
+    134500.0,
+    135000.0,
+    135500.0,
+    136000.0,
+    136500.0,
+    137000.0,
+    137500.0,
+    138000.0,
+    138500.0,
+    139000.0,
+    139500.0,
+    140000.0,
+    140500.0,
+    141000.0,
+    141500.0,
+    142000.0,
+    142500.0,
+    143000.0,
+    143500.0,
+    144000.0,
+    144500.0,
+    145000.0,
+    145500.0,
+    146000.0,
+    146500.0,
+    147000.0,
+    147500.0,
+    148000.0,
+    148500.0,
+    149000.0,
+    149500.0,
+    150000.0,
+    150150.0,
+    150300.0,
+    150450.0,
+    150600.0,
+    150750.0,
+    150900.0,
+    151050.0,
+    151200.0,
+    151350.0,
+    151500.0,
+    151650.0,
+    151800.0,
+    151950.0,
+    152100.0,
+    152250.0,
+    152400.0,
+    152550.0,
+    152700.0,
+    152850.0,
+    153000.0,
+    153150.0,
+    153300.0,
+    153450.0,
+    153600.0,
+    153750.0,
+    153900.0,
+    154050.0,
+    154200.0,
+    154350.0,
+    154500.0,
+    154650.0,
+    154800.0,
+    154950.0,
+    155100.0,
+    155250.0,
+    155400.0,
+    155550.0,
+    155700.0,
+    155850.0,
+    156000.0,
+    156150.0,
+    156300.0,
+    156450.0,
+    156600.0,
+    156750.0,
+    156900.0,
+    157050.0,
+    157200.0,
+    157350.0,
+    157500.0,
+    157650.0,
+    157800.0,
+    157950.0,
+    158100.0,
+    158250.0,
+    158400.0,
+    158550.0,
+    158700.0,
+    158850.0,
+    159000.0,
+    159150.0,
+    159300.0,
+    159450.0,
+    159600.0,
+    159750.0,
+    159900.0,
+    160050.0,
+    160200.0,
+    160350.0,
+    160500.0,
+    160650.0,
+    160800.0,
+    160950.0,
+    161100.0,
+    161250.0,
+    161400.0,
+    161550.0,
+    161700.0,
+    161850.0,
+    162000.0,
+    162150.0,
+    162300.0,
+    162450.0,
+    162600.0,
+    162750.0,
+    162900.0,
+    163050.0,
+    163200.0,
+    163350.0,
+    163500.0,
+    163650.0,
+    163800.0,
+    163950.0,
+    164100.0,
+    164250.0,
+    164400.0,
+    164550.0,
+    164700.0,
+    164850.0,
+    165000.0
+   ]
+  }
+ },
+ "models/modelling/power_systems_unit_commitment.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/power_systems.ipynb",
+  "kind": "executed",
+  "note": "Upstream issue: the binary variable is not linked to the output, so the code repeats the economic dispatch. The 'linked' values are derived by comparing the two useful commitments.",
+  "expected": {
+   "objective": 90000.0,
+   "as_coded": [
+    30000.0,
+    37500.0,
+    45000.0,
+    52500.0,
+    60000.0,
+    67500.0,
+    75000.0,
+    82500.0,
+    90000.0,
+    105000.00000000003,
+    120000.0,
+    135000.0,
+    150000.0,
+    null
+   ],
+   "linked": [
+    15000,
+    22500,
+    30000,
+    37500,
+    45000,
+    52500,
+    60000,
+    82500.0,
+    90000.0,
+    105000.00000000003,
+    120000.0,
+    135000.0,
+    150000.0,
+    null
+   ]
+  }
+ },
+ "models/modelling/maxcut.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/maxcut.ipynb",
+  "kind": "executed",
+  "note": "Upstream issue: the weights are stored once but scaled for a symmetric matrix, so its relaxation value 3.09 is below the maximum cut 6. SCS is accurate to about 1e-5.",
+  "rtol": 1e-05,
+  "expected": {
+   "objective": 6.0,
+   "relaxation": 6.1854860106049045,
+   "relaxation_upstream": 3.0927430053024523
+  }
+ },
+ "models/modelling/geometric_problems.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/geometric_problems.ipynb",
+  "kind": "executed",
+  "expected": {
+   "projection": 1.2633903612132322,
+   "polyhedra_distance": 0.0,
+   "linear_placement": 20.44474039109911,
+   "floor_planning": [
+    51.93446154361733,
+    51.1562218755639,
+    52.66920333306553,
+    52.545746196211816
+   ]
+  }
+ },
+ "models/modelling/facility_location.py": {
+  "source": "jump-dev_JuMPTutorials.jl/notebook/modelling/facility_location.ipynb",
+  "kind": "executed",
+  "expected": {
+   "uncapacitated": 5.701839454572419,
+   "capacitated": 6.1980444155009975
+  }
+ }
+}
